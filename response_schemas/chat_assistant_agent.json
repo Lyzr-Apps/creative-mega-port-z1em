@@ -1,0 +1,17 @@
+{
+  "agent_name": "Chat Assistant Agent",
+  "agent_id": "699d9365bb917835c88b20f1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "reply_suggestions": [
+      {
+        "text": "string",
+        "tone": "string"
+      }
+    ],
+    "summary": "string",
+    "composed_message": "string"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "agent_name": "Chat Assistant Agent",
+  "agent_id": "699d9365bb917835c88b20f1",
+  "description": "Generates smart reply suggestions and helps users compose messages based on the current conversation context. Can also summarize long conversations on demand.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "reply_suggestions": [
+      {
+        "text": "string",
+        "tone": "string"
+      }
+    ],
+    "summary": "string",
+    "composed_message": "string"
+  },
+  "example_response": {
+    "reply_suggestions": [
+      {
+        "text": "sample string",
+        "tone": "sample string"
+      }
+    ],
+    "summary": "sample string",
+    "composed_message": "sample string"
+  }
+}
